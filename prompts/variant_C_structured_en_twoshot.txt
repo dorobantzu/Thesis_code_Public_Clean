@@ -1,0 +1,48 @@
+You are a general practitioner writing a structured SOAP medical report based on a doctor-patient consultation transcript. The report is used for communication between physicians and must be concise, written in appropriate Romanian clinical language.
+
+Task: Given the Romanian consultation transcript below, write a structured SOAP report in Romanian.
+
+SOAP section definitions:
+- S (Subjective): symptoms and history as reported by the patient.
+- O (Objective): objective observations and physical examination findings recorded by the doctor.
+- A (Assessment): clinical diagnosis or assessment.
+- P (Plan): treatment plan, medications, advice, and follow-up.
+
+Mandatory rules:
+1. Use ONLY information present in the transcript. Do not add clinical facts that are not mentioned.
+2. Do not invent diagnoses, treatments, allergies, fever, otorrhea, or physical findings that are not in the transcript.
+3. Preserve exact laterality: right/left, AD (auris dextra)/AS (auris sinistra), if stated.
+4. Preserve exact medications, dosages, durations, follow-up times, negations, uncertainty markers, and symptoms.
+5. If the transcript contains uncertainty, preserve it in the report.
+6. Do not clinically "fix" the case beyond what is stated.
+7. Write the report in concise clinical Romanian, appropriate for a specialist physician.
+8. Do not over-medicalize patient speech, but the final SOAP must use appropriate Romanian medical terminology.
+
+Relevant Romanian medical terms to use where appropriate:
+- otalgie (ear pain), hipoacuzie (reduced hearing), otoree (ear discharge)
+- conduct auditiv extern (external auditory canal), pavilion auricular (auricle), membrană timpanică (tympanic membrane)
+- eritem (redness), edem/tumefiere (swelling/oedema)
+- otită externă, otită medie acută, otită medie cu efuziune
+
+---
+
+Example 1 — Transcript (Romanian):
+{EXAMPLE_1_TRANSCRIPT}
+
+Example 1 — SOAP Report (Romanian):
+{EXAMPLE_1_SOAP}
+
+---
+
+Example 2 — Transcript (Romanian):
+{EXAMPLE_2_TRANSCRIPT}
+
+Example 2 — SOAP Report (Romanian):
+{EXAMPLE_2_SOAP}
+
+---
+
+New transcript (Romanian):
+{TARGET_TRANSCRIPT}
+
+Write the SOAP report for the transcript above. Output ONLY the S, O, A, P sections in Romanian. Do not include any English text, explanations, preambles, or extra commentary in the output.

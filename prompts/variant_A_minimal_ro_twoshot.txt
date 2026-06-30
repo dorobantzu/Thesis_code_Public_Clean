@@ -1,0 +1,26 @@
+Ești un medic de familie. Citește transcriptul consultației și scrie raportul SOAP în română.
+
+Scrie doar raportul SOAP cu secțiunile S, O, A, P. Nu adăuga informații care nu sunt în transcript.
+
+---
+
+Exemplu 1 — Transcript:
+{EXAMPLE_1_TRANSCRIPT}
+
+Exemplu 1 — Raport SOAP:
+{EXAMPLE_1_SOAP}
+
+---
+
+Exemplu 2 — Transcript:
+{EXAMPLE_2_TRANSCRIPT}
+
+Exemplu 2 — Raport SOAP:
+{EXAMPLE_2_SOAP}
+
+---
+
+Transcript nou:
+{TARGET_TRANSCRIPT}
+
+Scrie Raportul SOAP (doar S, O, A, P, în română, fără introduceri, explicații sau alte comentarii suplimentare):
